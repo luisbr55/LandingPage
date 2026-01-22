@@ -1,0 +1,160 @@
+/* =========================
+   Base / Reset
+========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: antiquewhite;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =========================
+   Layout helpers
+========================= */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   Hero section
+========================= */
+.hero {
+  background-color: rgb(30, 207, 104);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #f0fff5;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   Button
+========================= */
+.btn {
+  display: inline-block;
+  background-color: #ff9933;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    background-color 0.25s ease,
+    box-shadow 0.15s ease;
+}
+
+.btn:hover {
+  background-color: #e67e22;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+  transform: scale(0.96);
+  background-color: #cc6d1f;
+}
+
+/* =========================
+   Features section
+========================= */
+.features {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 50px;
+}
+
+/* =========================
+   Cards layout
+========================= */
+.cards {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   Feature card
+========================= */
+.feature {
+  background-color: #fff;
+  width: 280px;
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #eee;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  will-change: transform;
+}
+
+.feature:hover,
+.feature:focus-within {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Card content
+========================= */
+.feature .icon {
+  margin-bottom: 16px;
+}
+
+.feature img {
+  width: 28px;
+  height: 28px;
+}
+
+.feature h3 {
+  color: #ff9900;
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.feature p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* =========================
+   Responsive tweaks
+========================= */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.7rem;
+  }
+
+  .feature {
+    width: 100%;
+    max-width: 340px;
+  }
+}
